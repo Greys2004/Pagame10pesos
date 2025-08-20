@@ -1,0 +1,6 @@
+@BooksProject.APIController_HostAddress = http://localhost:5003
+
+GET {{BooksProject.APIController_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

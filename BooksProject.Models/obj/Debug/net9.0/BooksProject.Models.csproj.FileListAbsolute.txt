@@ -1,0 +1,11 @@
+E:\6to semestre\geo-referenciados\Solucioness\BooksProject.Models\bin\Debug\net9.0\BooksProject.Models.deps.json
+E:\6to semestre\geo-referenciados\Solucioness\BooksProject.Models\bin\Debug\net9.0\BooksProject.Models.dll
+E:\6to semestre\geo-referenciados\Solucioness\BooksProject.Models\bin\Debug\net9.0\BooksProject.Models.pdb
+E:\6to semestre\geo-referenciados\Solucioness\BooksProject.Models\obj\Debug\net9.0\BooksProject.Models.GeneratedMSBuildEditorConfig.editorconfig
+E:\6to semestre\geo-referenciados\Solucioness\BooksProject.Models\obj\Debug\net9.0\BooksProject.Models.AssemblyInfoInputs.cache
+E:\6to semestre\geo-referenciados\Solucioness\BooksProject.Models\obj\Debug\net9.0\BooksProject.Models.AssemblyInfo.cs
+E:\6to semestre\geo-referenciados\Solucioness\BooksProject.Models\obj\Debug\net9.0\BooksProject.Models.csproj.CoreCompileInputs.cache
+E:\6to semestre\geo-referenciados\Solucioness\BooksProject.Models\obj\Debug\net9.0\BooksProject.Models.dll
+E:\6to semestre\geo-referenciados\Solucioness\BooksProject.Models\obj\Debug\net9.0\refint\BooksProject.Models.dll
+E:\6to semestre\geo-referenciados\Solucioness\BooksProject.Models\obj\Debug\net9.0\BooksProject.Models.pdb
+E:\6to semestre\geo-referenciados\Solucioness\BooksProject.Models\obj\Debug\net9.0\ref\BooksProject.Models.dll
